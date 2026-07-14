@@ -2,6 +2,10 @@
 
 A lightweight, zero-distortion, auto-sizing terminal logging utility for SystemVerilog testbenches. 
 
+<p align="center">
+  <img src="assets/smart_table.png" alt="SmartTable Output" width="600">
+</p>
+
 When verifying complex IP blocks, traditional `$display` or `$monitor` statements easily break and distort text formatting when signal widths or string sizes change dynamically. `SmartTable` solves this by continuously buffering your simulation data, automatically calculating the maximum width required for every column, and printing a perfectly aligned, pristine table at the end of your simulation run.
 
 ---
